@@ -1,0 +1,33 @@
+# Build outputs
+build/
+dist/
+out/
+*.elf
+*.bin
+*.hex
+*.uf2
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Large generated logs / captures (store selected evidence intentionally)
+*.bag
+*.ulg
+*.tlog
