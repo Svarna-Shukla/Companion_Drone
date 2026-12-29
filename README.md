@@ -48,10 +48,12 @@ The idea is to make this more than just a drone. I want it to be a personal assi
 
 ## Current Progress
 
-This project is currently in its early design stage. I'm working on figuring out how the different components will communicate and how the drone's various features will work together.
+The initial concept, X-frame direction, and system flowchart have been planned. I've also started researching the flight hardware and putting together a preliminary bill of materials.
+
+The current parts list is a shortlist, not a final or purchased setup. Compatibility, exact dimensions, wiring, mounting, and prices still need to be checked before ordering anything. No flight hardware has been assembled or tested yet.
 
 ## What's Next?
 
-I'll be researching the hardware, figuring out the components I'll need, and gradually turning this idea into a working prototype.
+The next steps are to verify the component choices, finish the frame design, and prepare for the first prototype. The first goal is to build and test a basic flying platform before adding the wristband, camera-based obstacle detection, and AI assistant features.
 
 **Let's see if I can actually build JARVIS.** 🚀
