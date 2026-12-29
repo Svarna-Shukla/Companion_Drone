@@ -3,6 +3,8 @@
 **Date:** December 29, 2026  
 **Artifact:** [Companion Drone system flowchart in Lucidchart](https://lucid.app/lucidchart/6252c8d1-ea7a-47fa-932d-3bb31f1a3e7e/edit)
 
+![Companion Drone system flowchart](../images/system-flowchart.png)
+
 I created this flowchart to map out the main control paths and what the drone should do in different situations.
 
 The diagram currently covers:
