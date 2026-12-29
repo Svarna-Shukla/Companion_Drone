@@ -1,12 +1,17 @@
-Part Name,Quantity,Unit Price,Total Price,Purchase Link,Status
-HappyModel EX1404 2750KV Motor,4,TBD,TBD,https://happymodel.cn/,Selected
-Gemfan 4024-2 Propeller,4,TBD,TBD,https://www.gemfanhobby.com/,Selected
-CNHL MiniStar 850mAh 4S 70C Battery,1,TBD,TBD,TBD,Selected
-Skystars KM35 35A 4-in-1 ESC,1,50.99,50.99,TBD,Provisional
-Flight Controller,1,TBD,TBD,TBD,Needed
-RadioMaster RP1 ELRS Receiver,1,TBD,TBD,TBD,Candidate
-ESP32 Development Board,1,TBD,TBD,TBD,Candidate
-FPV Camera,1,TBD,TBD,TBD,Candidate
-3D Printed Frame,1,TBD,TBD,Self fabricated,To fabricate
-Wiring and Connectors,1,TBD,TBD,TBD,Needed
-Mounting Hardware and Screws,1,TBD,TBD,TBD,Needed
+Part Name,Quantity,Unit Price,Total Price,Purchase Link,Status,Notes
+HappyModel EX1404 2750KV Motor,4,TBD,TBD,https://happymodel.cn/,Shortlisted,"Manufacturer test data exists for 4S with Gemfan 4024-2; verify exact motor version and mounting"
+Gemfan Hurricane 4024-2 Propeller,2 sets,TBD,TBD,https://www.gemfanhobby.com/,Shortlisted,"4-inch two-blade; verify hub/retention fit and propeller clearance before purchase"
+GNB 1300mAh 4S 120C LiPo Battery,1,TBD,TBD,TBD,Shortlisted,"14.8V nominal; XT60; verify dimensions, weight and genuine continuous-current limits"
+Skystars F405 Mini HD2 Flight Controller + KM35 35A 4-in-1 ESC,1 stack,TBD,TBD,https://www.skystars-rc.com/,Shortlisted,"Verify exact revision, FC-ESC harness, pinout, BEC limits and mounting before purchase"
+RadioMaster Pocket ELRS 2.4GHz Transmitter,1,TBD,TBD,https://www.radiomasterrc.com/,Shortlisted,"Must be ExpressLRS 2.4GHz version, not MPM CC2500; check battery inclusion"
+RadioMaster RP1 V2 ELRS 2.4GHz Receiver,1,TBD,TBD,https://www.radiomasterrc.com/,Shortlisted,"External antenna; 5V supply; CRSF over UART; verify exact connector and wiring"
+ESP32-S3 DevKitC-1,2,TBD,TBD,https://www.espressif.com/,Shortlisted,"One drone-side and one wristband-side; board dimensions and power budget to verify"
+MPU-6050 IMU module,1,TBD,TBD,TBD,Shortlisted,"Wristband motion sensor; verify module voltage compatibility and exact board"
+4S LiPo balance charger,1,TBD,TBD,TBD,Needed,"Must support 4S balance charging and suitable charge current"
+LiPo safe storage/transport solution,1,TBD,TBD,TBD,Needed,"Select appropriate storage and transport protection"
+Battery strap and retention hardware,1 set,TBD,TBD,TBD,Needed,"Do not rely on an untested snap-fit as primary battery retention"
+Wiring,connectors and heat-shrink,1 lot,TBD,TBD,TBD,Needed,"Determine exact wire gauges and connector types from verified electrical design"
+Motor mounting screws and hardware,1 set,TBD,TBD,TBD,Needed,"Confirm thread, length and motor mounting pattern before purchase"
+3D-printed X-frame,1,TBD,TBD,Self fabricated,Design pending,"Preliminary geometry only; structural and propeller-clearance validation required"
+Camera and video system,1,TBD,TBD,TBD,Deferred,"Not part of first-flight prototype"
+Obstacle-detection sensors,As required,TBD,TBD,TBD,Deferred,"Select after basic flight and companion architecture validation"
